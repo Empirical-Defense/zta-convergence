@@ -1,0 +1,3800 @@
+{
+  "version": 1,
+  "mergeStrategy": "grouped-by-ztaCapabilityId",
+  "notes": [
+    "Crosswalk entries are derived from shared DoD ZTA activity IDs.",
+    "Use msZeroTrust, scubaGear, and pingCastle arrays inside each group to resolve findings across the three source reports."
+  ],
+  "crosswalks": [
+    {
+      "ztaCapabilityId": "1.1.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.6.1v1",
+            "title": "User passwords SHALL NOT expire."
+          },
+          "ztaCapabilityId": "1.1.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.7.3v1",
+            "title": "Privileged users SHALL be provisioned cloud-only accounts separate from an on-premises directory or other federated identity providers."
+          },
+          "ztaCapabilityId": "1.1.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.5.1v1",
+            "title": "SMTP AUTH SHALL be disabled."
+          },
+          "ztaCapabilityId": "1.1.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.10.2v1",
+            "title": "Emails identified as containing malware SHALL be quarantined or dropped."
+          },
+          "ztaCapabilityId": "1.1.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.11.2v1",
+            "title": "User warnings, comparable to the user safety tips included with EOP, SHOULD be displayed."
+          },
+          "ztaCapabilityId": "1.1.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.1.3v1",
+            "title": "Anonymous users and dial-in callers SHOULD NOT be admitted automatically."
+          },
+          "ztaCapabilityId": "1.1.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.1.4v1",
+            "title": "Internal users SHOULD be admitted automatically."
+          },
+          "ztaCapabilityId": "1.1.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.7.2v1",
+            "title": "Users SHOULD be prevented from opening or downloading files detected as malware."
+          },
+          "ztaCapabilityId": "1.1.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.2.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "21777",
+            "title": "App instance property lock is configured for all multitenant applications"
+          },
+          "ztaCapabilityId": "1.2.1"
+        },
+        {
+          "match": {
+            "testId": "21869",
+            "title": "Enterprise applications must require explicit assignment or scoped provisioning"
+          },
+          "ztaCapabilityId": "1.2.1"
+        },
+        {
+          "match": {
+            "testId": "21886",
+            "title": "Applications are configured for automatic user provisioning"
+          },
+          "ztaCapabilityId": "1.2.1"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.3.6v1",
+            "title": "Phishing-resistant MFA SHALL be required for highly privileged roles."
+          },
+          "ztaCapabilityId": "1.2.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.7.2v1",
+            "title": "Privileged users SHALL be provisioned with finer-grained roles instead of Global Administrator."
+          },
+          "ztaCapabilityId": "1.2.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.7.4v1",
+            "title": "Permanent active role assignments SHALL NOT be allowed for highly privileged roles."
+          },
+          "ztaCapabilityId": "1.2.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.7.6v1",
+            "title": "Activation of the Global Administrator role SHALL require approval."
+          },
+          "ztaCapabilityId": "1.2.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.7.7v1",
+            "title": "Eligible and Active highly privileged role assignments SHALL trigger an alert."
+          },
+          "ztaCapabilityId": "1.2.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.7.9v1",
+            "title": "User activation of other highly privileged roles SHOULD trigger an alert."
+          },
+          "ztaCapabilityId": "1.2.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.8.2v1",
+            "title": "Only users with the Guest Inviter role SHOULD be able to invite guest users."
+          },
+          "ztaCapabilityId": "1.2.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.2.2",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "25407",
+            "title": "Internet Access security policies are enforced through Conditional Access for user-aware protection"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "25377",
+            "title": "Users accessing external applications from corporate devices are blocked unless explicitly authorized by tenant restrictions policies"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "24824",
+            "title": "Conditional Access policies block access from noncompliant devices"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "21830",
+            "title": "Conditional Access policies for Privileged Access Workstations are configured"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "35001",
+            "title": "Conditional Access RMS Exclusions"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "25394",
+            "title": "Quick Access is bound to a Conditional Access policy"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "25481",
+            "title": "All Private Access applications have assigned users or groups"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "25395",
+            "title": "Private Access application segments enforce least-privilege access"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "25382",
+            "title": "Traffic forwarding profiles are scoped to appropriate users and groups for controlled deployment"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "21954",
+            "title": "Restrict nonadministrator users from recovering the BitLocker keys for their owned devices"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "21964",
+            "title": "Enable protected actions to secure Conditional Access policy creation and changes"
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "25379",
+            "title": "Conditional Access policies use compliant network controls"
+          },
+          "ztaCapabilityId": "1.2.2"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.1.1v1",
+            "title": "Legacy authentication SHALL be blocked."
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.3.5v1",
+            "title": "The authentication methods SMS, Voice Call, and Email One-Time Passcode (OTP) SHALL be disabled."
+          },
+          "ztaCapabilityId": "1.2.2"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.5.3v1",
+            "title": "An admin consent workflow SHALL be configured for applications."
+          },
+          "ztaCapabilityId": "1.2.2"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.2.3",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.9.4v1",
+            "title": "Alternatively chosen filtering solutions SHOULD offer services comparable to Microsoft Defender's Common Attachment Filter."
+          },
+          "ztaCapabilityId": "1.2.3"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.14.4v1",
+            "title": "If a third-party party filtering solution is used, the solution SHOULD offer services comparable to the native spam filtering offered by Microsoft."
+          },
+          "ztaCapabilityId": "1.2.3"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.2.4",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.POWERPLATFORM.1.1v1",
+            "title": "The ability to create production and sandbox environments SHALL be restricted to admins."
+          },
+          "ztaCapabilityId": "1.2.4"
+        },
+        {
+          "match": {
+            "testId": "MS.POWERPLATFORM.1.2v1",
+            "title": "The ability to create trial environments SHALL be restricted to admins."
+          },
+          "ztaCapabilityId": "1.2.4"
+        },
+        {
+          "match": {
+            "testId": "MS.SHAREPOINT.2.2v1",
+            "title": "File and folder default sharing permissions SHALL be set to View."
+          },
+          "ztaCapabilityId": "1.2.4"
+        },
+        {
+          "match": {
+            "testId": "MS.SHAREPOINT.3.2v1",
+            "title": "The allowable file and folder permissions for links SHALL be set to View only."
+          },
+          "ztaCapabilityId": "1.2.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.2.5",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.8.1v1",
+            "title": "Guest users SHOULD have limited or restricted access to Microsoft Entra ID directory objects."
+          },
+          "ztaCapabilityId": "1.2.5"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.3.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "21800",
+            "title": "All user sign-in activity uses strong authentication methods"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21801",
+            "title": "Users have strong authentication methods configured"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21802",
+            "title": "Microsoft Authenticator app shows sign-in context"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21803",
+            "title": "Migrate from legacy MFA and SSPR policies"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21806",
+            "title": "Secure the MFA registration (My Security Info) page"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21811",
+            "title": "Password expiration is disabled"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21847",
+            "title": "Password protection for on-premises is enabled"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21799",
+            "title": "Restrict high risk sign-ins"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21892",
+            "title": "All sign-in activity comes from managed devices"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21783",
+            "title": "Privileged Microsoft Entra built-in roles are targeted with Conditional Access policies to enforce phishing-resistant methods"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21840",
+            "title": "Security key attestation is enforced"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21786",
+            "title": "User sign-in activity uses token protection"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21804",
+            "title": "SMS and Voice Call authentication methods are disabled"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "25396",
+            "title": "Conditional Access policies enforce strong authentication for private apps"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "24551",
+            "title": "Authentication on Windows uses Windows Hello for Business"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "25403",
+            "title": "DC Agent is deployed and enforcing strong authentication policies"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21850",
+            "title": "Smart lockout threshold set to 10 or less"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21841",
+            "title": "Microsoft Authenticator app report suspicious activity setting is enabled"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21784",
+            "title": "All user sign in activity uses phishing-resistant authentication methods"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21828",
+            "title": "Authentication transfer is blocked"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21844",
+            "title": "Block legacy Azure AD PowerShell module"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21842",
+            "title": "Block administrators from using SSPR"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21863",
+            "title": "All high-risk sign-ins are triaged"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "25533",
+            "title": "DDoS Protection is enabled for all Public IP Addresses in VNETs"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21797",
+            "title": "Restrict access to high risk users"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21953",
+            "title": "Local Admin Password Solution is deployed"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "35032",
+            "title": "Adaptive Protection is enabled in data loss prevention policies"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21941",
+            "title": "Token protection policies are configured"
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "21808",
+            "title": "Restrict device code flow"
+          },
+          "ztaCapabilityId": "1.3.1"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.3.1v1",
+            "title": "Phishing-resistant MFA SHALL be enforced for all users."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.3.2v1",
+            "title": "If phishing-resistant MFA has not been enforced, an alternative MFA method SHALL be enforced for all users."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.3.3v2",
+            "title": "If Microsoft Authenticator is enabled, it SHALL be configured to show login context information."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.3.1v1",
+            "title": "Safe attachments SHOULD be enabled for SharePoint, OneDrive, and Microsoft Teams."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.6.1v1",
+            "title": "Unified Audit logging SHALL be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.3.1v1",
+            "title": "DKIM SHOULD be enabled for all domains."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.12.2v1",
+            "title": "Safe lists SHOULD NOT be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.13.1v1",
+            "title": "Mailbox auditing SHALL be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.14.1v2",
+            "title": "A spam filter SHALL be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.15.1v1",
+            "title": "URL comparison with a block-list SHOULD be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.15.3v1",
+            "title": "User click tracking SHOULD be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.17.1v1",
+            "title": "Unified Audit logging SHALL be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.POWERPLATFORM.3.1v1",
+            "title": "Power Platform tenant isolation SHALL be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.1.2v2",
+            "title": "Anonymous users SHALL NOT be enabled to start meetings."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.1.5v1",
+            "title": "Dial-in users SHOULD NOT be enabled to bypass the lobby."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.2.2v2",
+            "title": "Unmanaged users SHALL NOT be enabled to initiate contact with internal users."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.2.3v2",
+            "title": "Internal users SHOULD NOT be enabled to initiate contact with unmanaged users."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.8.1v1",
+            "title": "URL comparison with a blocklist SHOULD be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.8.2v1",
+            "title": "User click tracking SHOULD be enabled."
+          },
+          "ztaCapabilityId": "1.3.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.3.2",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.4.2v1",
+            "title": "The DMARC message rejection option SHALL be p=reject."
+          },
+          "ztaCapabilityId": "1.3.2"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.14.2v1",
+            "title": "Spam and high confidence spam SHALL be moved to either the junk email folder or the quarantine folder."
+          },
+          "ztaCapabilityId": "1.3.2"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.3.3",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.7.1v1",
+            "title": "External sender warnings SHALL be implemented."
+          },
+          "ztaCapabilityId": "1.3.3"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.4.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "24560",
+            "title": "Local administrator credentials on Windows are protected by Windows LAPS"
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "testId": "21835",
+            "title": "Emergency access accounts are configured appropriately"
+          },
+          "ztaCapabilityId": "1.4.1"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.7.5v1",
+            "title": "Provisioning users to highly privileged roles SHALL NOT occur outside of a PAM system."
+          },
+          "ztaCapabilityId": "1.4.1"
+        }
+      ],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "A-AnonymousAuthorizedGPO",
+            "title": "Check for GPO granting access to the domain without any account"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DC-Spooler",
+            "title": "Ensure that the Print Spooler service cannot be abused to get the DC credentials"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DCRefuseComputerPwdChange",
+            "title": "Ensure that Domain Controllers don't deny the change of computer account passwords."
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DsHeuristicsAllowAnonNSPI",
+            "title": "Check for access without any account to the Name Service Provider Interface (NSPI) protocol"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DsHeuristicsAnonymous",
+            "title": "Check for access without any account via a forest wide setting"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DsHeuristicsDoNotVerifyUniqueness",
+            "title": "Check if the UPN and SPN uniqueness check has been disabled"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-Guest",
+            "title": "Check if the guest account is enabled"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-Krbtgt",
+            "title": "Mitigate golden ticket attack via a regular change of the krbtgt password"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-LAPS-Joined-Computers",
+            "title": "Check if LAPS passwords can be retrieved from computers that have been added manually by users."
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-LAPS-Not-Installed",
+            "title": "Check if the LAPS tool to handle the native local administrator passwords is installed"
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-LMHashAuthorized",
+            "title": "Check for GPO enabling the unsafe algorithm LM hash"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "manual: LM hash permitted -> password policy -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-LimitBlankPasswordUse",
+            "title": "Check for GPO allowing accounts without password to be accessed from the network"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-MinPwdLen",
+            "title": "Check for short password length in password policy"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-NoServicePolicy",
+            "title": "Check the Password Policy for Service Accounts (Information)"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-NullSession",
+            "title": "Retrieve data from the domain without any account"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-PreWin2000Anonymous",
+            "title": "Check for Windows 2000 compatibility which allows access to the domain without any account"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-PreWin2000AuthenticatedUsers",
+            "title": "Check that the \"Pre-Windows 2000 Compatible Access\" group does not contain \"Authenticated Users\""
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-ProtectedUsers",
+            "title": "Check for presence of the Protected Users group"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-PwdGPO",
+            "title": "Find Password GPO"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-ReversiblePwd",
+            "title": "Check for GPO which enables reversible passwords"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-RootDseAnonBinding",
+            "title": "Ensure that the rootDse Anonymous Binding is disabled"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-SmartCardPwdRotation",
+            "title": "Automatic password rotation for smart card is not in place"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-SmartCardRequired",
+            "title": "Check for accounts using smart card with unchanged password for a long time"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-UnixPwd",
+            "title": "Check if attributes unixUserPassword and userPassword are set"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "heuristic: Account hygiene/password lifecycle -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-AdminLogin",
+            "title": "Check for Native administrator usage"
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-AdminNum",
+            "title": "Check for number of Administrator accounts above the baseline"
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-AdminPwdTooOld",
+            "title": "Check if all admin passwords are changed on the field."
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-Inactive",
+            "title": "Check for inactive administrator accounts"
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-LoginDCEveryone",
+            "title": "Ensure that the privilege to log on Domain Controllers are not granted to everyone by GPO"
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-LogonDenied",
+            "title": "Check if there is a policy preventing administrators to connect to lower tier systems."
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-OperatorsEmpty",
+            "title": "Check that the operator groups are empty"
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-ProtectedUsers",
+            "title": "Check if all privileged accounts are in the special group Protected Users."
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "P-ServiceDomainAdmin",
+            "title": "Check if Service Accounts (aka accounts with never expiring password) are domain administrators"
+          },
+          "ztaCapabilityId": "1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-NoPreAuth",
+            "title": "Check if all accounts require Kerberos pre-authentication"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-PrimaryGroup",
+            "title": "Check for hidden group membership for user accounts"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-SIDHistory",
+            "title": "SIDHistory check"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "manual: SIDHistory in use -> account hygiene/cleanup -> 1.4.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-TerminalServicesGPO",
+            "title": "Verify Terminal Services configuration best practices in GPO"
+          },
+          "ztaCapabilityId": "1.4.1",
+          "notes": "semantic: fallback account hygiene -> 1.4.1"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "1.4.2",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.2.1v1",
+            "title": "Users detected as high risk SHALL be blocked."
+          },
+          "ztaCapabilityId": "1.4.2"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.2.2v1",
+            "title": "A notification SHOULD be sent to the administrator when high-risk users are detected."
+          },
+          "ztaCapabilityId": "1.4.2"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.6.1v1",
+            "title": "Contact folders SHALL NOT be shared with all domains."
+          },
+          "ztaCapabilityId": "1.4.2"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.6.2v1",
+            "title": "Calendar details SHALL NOT be shared with all domains."
+          },
+          "ztaCapabilityId": "1.4.2"
+        }
+      ],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "P-AdminEmailOn",
+            "title": "Check if administrator accounts are email enabled."
+          },
+          "ztaCapabilityId": "1.4.2"
+        },
+        {
+          "match": {
+            "ruleId": "P-DsHeuristicsAdminSDExMask",
+            "title": "Ensure that the AdminSDHolder protection has not been disabled for some critical groups"
+          },
+          "ztaCapabilityId": "1.4.2"
+        },
+        {
+          "match": {
+            "ruleId": "P-DsHeuristicsDoListObject",
+            "title": "Check if the behavior DoListObject has been enabled"
+          },
+          "ztaCapabilityId": "1.4.2"
+        },
+        {
+          "match": {
+            "ruleId": "P-RecoveryModeUnprotected",
+            "title": "Ensure the \"automatic administrative logon\" feature of the recovery mode is not enabled"
+          },
+          "ztaCapabilityId": "1.4.2"
+        },
+        {
+          "match": {
+            "ruleId": "P-RecycleBin",
+            "title": "Ensure that the Recycle Bin feature is enabled"
+          },
+          "ztaCapabilityId": "1.4.2"
+        },
+        {
+          "match": {
+            "ruleId": "P-UnprotectedOU",
+            "title": "Check if OUs and Containers are protected from accidental deletion."
+          },
+          "ztaCapabilityId": "1.4.2"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "1.4.3",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "21812",
+            "title": "Maximum number of Global Administrators doesn't exceed eight users"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21813",
+            "title": "High Global Administrator to privileged user ratio"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21814",
+            "title": "Privileged accounts are cloud native identities"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21817",
+            "title": "Global Administrator role activation triggers an approval workflow"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21815",
+            "title": "All privileged role assignments are activated just in time and not permanently active"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "25383",
+            "title": "Global and GSA admin privileges are tightly limited to prevent tenant-wide compromise"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21818",
+            "title": "Privileged role activations have monitoring and alerting configured"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "22128",
+            "title": "Guests are not assigned high privileged directory roles"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21782",
+            "title": "Privileged accounts have phishing-resistant methods registered"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21788",
+            "title": "Global Administrators don't have standing access to Azure subscriptions"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21836",
+            "title": "Workload Identities are not assigned privileged roles"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21816",
+            "title": "All Microsoft Entra privileged role assignments are managed with PIM"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21820",
+            "title": "Activation alert for all privileged role assignments"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21819",
+            "title": "Activation alert for Global Administrator role assignment"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "testId": "21837",
+            "title": "Limit the maximum number of devices per user to 10"
+          },
+          "ztaCapabilityId": "1.4.3"
+        }
+      ],
+      "scubaGear": [],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "A-AdminSDHolder",
+            "title": "Check for suspicious account(s) used in administrator activities"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "A-BadSuccessor",
+            "title": "BadSuccessor Delegation Detected"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "A-MembershipEveryone",
+            "title": "Check if a GPO assigns everyone to a local group"
+          },
+          "ztaCapabilityId": "1.4.3",
+          "notes": "manual: Everyone added to local group -> privileged exposure -> 1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "A-PreWin2000Other",
+            "title": "Check that the \"Pre-Windows 2000 Compatible Access\" group has not been modified from its default"
+          },
+          "ztaCapabilityId": "1.4.3",
+          "notes": "manual: PreWin2000 group modified -> privileged exposure -> 1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-ControlPathIndirectEveryone",
+            "title": "Check if there is a control path involving everyone-like groups."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-ControlPathIndirectMany",
+            "title": "Check if there is a control path involving too many users or computers."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DCOwner",
+            "title": "At least one domain controller is not owned correctly"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DNSAdmin",
+            "title": "Check if the Dns Admins group is not empty"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DNSDelegation",
+            "title": "Check if there is an explicit delegation on DNS servers."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DangerousExtendedRight",
+            "title": "Check for Dangerous rights found in OU delegation"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-Delegated",
+            "title": "At least one administrator account can be delegated"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DelegationDCa2d2",
+            "title": "Check if all DC have no constrained delegation."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DelegationDCsourcedeleg",
+            "title": "Check if all DC have no resource based constrained delegation."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DelegationDCt2a4d",
+            "title": "Check if all DC have no constrained delegation with protocol transition."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DelegationEveryone",
+            "title": "A Delegation is granted to Everyone"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DelegationFileDeployed",
+            "title": "Ensure that files deployed by a GPO cannot be modified by everyone."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DelegationGPOData",
+            "title": "Ensure that GPO items cannot be modified by any user"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DelegationKeyAdmin",
+            "title": "Ensure that bogus Windows Server 2016 AD prep did not introduce vulnerabilities"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DelegationLoginScript",
+            "title": "Ensure that all login scripts cannot be modified by any user"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-DisplaySpecifier",
+            "title": "Ensure that custom Display Specifiers are stored in SYSVOL"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-ExchangeAdminSDHolder",
+            "title": "Ensure that Exchange did not modify the AdminSDHolder object to introduce vulnerabilities"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-ExchangePrivEsc",
+            "title": "Ensure that Exchange did not introduce security vulnerabilities"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-Kerberoasting",
+            "title": "Check if admin accounts are vulnerable to the Kerberoast attack."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-PrivilegeEveryone",
+            "title": "Ensure that dangerous privileges are not granted to everyone by GPO"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-RODCAdminRevealed",
+            "title": "Check if privileged users have been revealed on RODC"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-RODCAllowedGroup",
+            "title": "Check the Allowed RODC Password Replication Group group"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-RODCDeniedGroup",
+            "title": "Check the Denied RODC Password Replication Group group"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-RODCKrbtgtOrphan",
+            "title": "Krbtgt accounts created for RODC not associated anymore to a RODC"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-RODCNeverReveal",
+            "title": "Check if the protection against revealing privileged group is active"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-RODCRevealOnDemand",
+            "title": "Check if a privileged group can be revealed on a RODC"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-RODCSYSVOLWrite",
+            "title": "Check if RODCs have write access to the SYSVOL volume"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-SchemaAdmin",
+            "title": "Avoid unexpected schema modifications which could result in domain rebuild"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-TrustedCredManAccessPrivilege",
+            "title": "Check if there is the privilege \"Access Credential Manager\" has been explicitly granted to a user other than the \"Winlogon service\"."
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-UnconstrainedDelegation",
+            "title": "Ensure that no accounts are subject to unconstrained delegation"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "P-UnkownDelegation",
+            "title": "Check delegations for the recipient's existence"
+          },
+          "ztaCapabilityId": "1.4.3"
+        },
+        {
+          "match": {
+            "ruleId": "S-NoPreAuthAdmin",
+            "title": "Check if all admin accounts require Kerberos pre-authentication"
+          },
+          "ztaCapabilityId": "1.4.3",
+          "notes": "semantic: Privileged account controls -> 1.4.3"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "1.5.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.2.2v2",
+            "title": "An SPF policy SHALL be published for each domain that fails all non-approved senders."
+          },
+          "ztaCapabilityId": "1.5.1"
+        }
+      ],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "A-DC-WebClient",
+            "title": "Ensure that the WebClient client cannot be abused to force a DC connection to a HTTP server"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "heuristic: Protocol/crypto hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DCLdapSign",
+            "title": "Check if signing is really required for LDAP"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "semantic: Protocol/crypto hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DCLdapsChannelBinding",
+            "title": "Check if the Channel Binding is enabled for LDAPS"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "semantic: Protocol/crypto hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DCLdapsProtocolAdvanced",
+            "title": "Check if LDAPS is using Tls 1.0 or Tls 1.1."
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "heuristic: Protocol/crypto hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DsHeuristicsLDAPSecurity",
+            "title": "Check if the mitigation for CVE-2021-42291 has been enabled"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "semantic: Protocol/crypto hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-HardenedPaths",
+            "title": "Hardened Paths weakness"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "manual: Hardened paths/file hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-LDAPSigningDisabled",
+            "title": "Ensure LDAP signing requirements is not set to None"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "semantic: Protocol/crypto hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-NTFRSOnSysvol",
+            "title": "Check if NTFRS is used to replicate SYSVOL"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "manual: NTFRS replication (legacy) -> protocol hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-NoGPOLLMNR",
+            "title": "Check if LLMNR can be used to steal credentials"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "manual: LLMNR vulnerable to credential theft -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-NoNetSessionHardening",
+            "title": "Check if NetCease has been put in place to mitigate Bloodhound"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "manual: Net session hardening missing -> mitigations -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-ADRegistration",
+            "title": "Check the process of registration of computers to the domain"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-ADRegistrationSchema",
+            "title": "Vulnerable Schema Class check"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-C-Inactive",
+            "title": "Inactive computer check"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-C-PrimaryGroup",
+            "title": "Check for hidden group membership for computer accounts"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-C-Reversible",
+            "title": "Check for reversible passwords used for computer accounts"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-Duplicate",
+            "title": "Duplicate account check"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-FolderOptions",
+            "title": "Verify the Default Application for Script File Execution"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "manual: Default app for scripts -> execution hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-Inactive",
+            "title": "Inactive account check"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-JavaSchema",
+            "title": "Search for Java schema extension RFC 2713"
+          },
+          "ztaCapabilityId": "1.5.1",
+          "notes": "manual: Java schema extension present -> schema hardening -> 1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-PwdLastSet-45",
+            "title": "Check if all computers are using regular password change practices."
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-PwdLastSet-90",
+            "title": "Check if all computers have changed their passwords in the last 3 months."
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-PwdLastSet-Cluster",
+            "title": "Check if all cluster are using regular password change practices."
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-PwdLastSet-DC",
+            "title": "Check if all DC are using regular password change practices."
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-PwdNeverExpires",
+            "title": "Check that there is no account with never-expiring passwords"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-PwdNotRequired",
+            "title": "Check that every account requires a password"
+          },
+          "ztaCapabilityId": "1.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-Reversible",
+            "title": "Check for reversible password used for user accounts"
+          },
+          "ztaCapabilityId": "1.5.1"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "1.5.2",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "21790",
+            "title": "Outbound cross-tenant access settings are configured"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "25378",
+            "title": "External collaboration is governed by explicit Cross-Tenant Access Policies"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21875",
+            "title": "All entitlement management assignment policies that apply to external users require connected organizations"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21822",
+            "title": "Guest access is limited to approved tenants"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21929",
+            "title": "All entitlement management packages that apply to guests have expirations or access reviews configured in their assignment policies"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21858",
+            "title": "Inactive guest identities are disabled or removed from the tenant"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21874",
+            "title": "Guest access is limited to approved tenants"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21824",
+            "title": "Guests don't have long lived sign-in sessions"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21878",
+            "title": "All entitlement management policies have an expiration date"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21877",
+            "title": "All guests have a sponsor"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21792",
+            "title": "Guests have restricted access to directory objects"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21780",
+            "title": "No usage of ADAL in the tenant"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "testId": "21787",
+            "title": "Permissions to create new tenants are limited to the Tenant Creator role"
+          },
+          "ztaCapabilityId": "1.5.2"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.4.1v1",
+            "title": "A DMARC policy SHALL be published for every second-level domain."
+          },
+          "ztaCapabilityId": "1.5.2"
+        }
+      ],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "T-AzureADSSO",
+            "title": "Check if password rotation is in place with Entra ID SSO"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "ruleId": "T-FileDeployedOutOfDomain",
+            "title": "Check if files deployed may be located in a trusted domain"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "ruleId": "T-Inactive",
+            "title": "Check for inactive trusts"
+          },
+          "ztaCapabilityId": "1.5.2"
+        },
+        {
+          "match": {
+            "ruleId": "T-ScriptOutOfDomain",
+            "title": "Check if login scripts may be located in a trusted domain"
+          },
+          "ztaCapabilityId": "1.5.2"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "1.5.3",
+      "msZeroTrust": [],
+      "scubaGear": [],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "T-AlgsAES",
+            "title": "Check if AES is enabled on trusts"
+          },
+          "ztaCapabilityId": "1.5.3"
+        },
+        {
+          "match": {
+            "ruleId": "T-Downlevel",
+            "title": "Check for trusts compatible with NT4"
+          },
+          "ztaCapabilityId": "1.5.3"
+        },
+        {
+          "match": {
+            "ruleId": "T-SIDFiltering",
+            "title": "Check for Trusts whose security is not maximum"
+          },
+          "ztaCapabilityId": "1.5.3"
+        },
+        {
+          "match": {
+            "ruleId": "T-SIDHistoryDangerous",
+            "title": "Check if dangerous SID are stored in the SIDHistory attribute."
+          },
+          "ztaCapabilityId": "1.5.3"
+        },
+        {
+          "match": {
+            "ruleId": "T-SIDHistorySameDomain",
+            "title": "Check for local backdoor stored in SID History"
+          },
+          "ztaCapabilityId": "1.5.3"
+        },
+        {
+          "match": {
+            "ruleId": "T-SIDHistoryUnknownDomain",
+            "title": "Check if the account has been migrated from a domain which doesn't exist anymore"
+          },
+          "ztaCapabilityId": "1.5.3"
+        },
+        {
+          "match": {
+            "ruleId": "T-TGTDelegation",
+            "title": "Check if Kerberos delegation can be used to take control of the forest from a trusted forest"
+          },
+          "ztaCapabilityId": "1.5.3"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "1.6.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.4.4v1",
+            "title": "An agency point of contact SHOULD be included for aggregate and failure reports."
+          },
+          "ztaCapabilityId": "1.6.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.1.7v2",
+            "title": "Record an event SHOULD NOT be set to Always record."
+          },
+          "ztaCapabilityId": "1.6.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.6.3",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.TEAMS.1.1v1",
+            "title": "External meeting participants SHOULD NOT be enabled to request control of shared desktops or windows."
+          },
+          "ztaCapabilityId": "1.6.3"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.7.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.DEFENDER.4.6v1",
+            "title": "The custom policy SHOULD include an action to block access to sensitive information by restricted apps and unwanted Bluetooth applications."
+          },
+          "ztaCapabilityId": "1.7.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.4.3v1",
+            "title": "The DMARC point of contact for aggregate reports SHALL include `reports@dmarc.cyber.dhs.gov`."
+          },
+          "ztaCapabilityId": "1.7.1"
+        },
+        {
+          "match": {
+            "testId": "MS.SHAREPOINT.2.1v1",
+            "title": "File and folder default sharing scope SHALL be set to Specific people (only the people the user specifies)."
+          },
+          "ztaCapabilityId": "1.7.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.8.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.SHAREPOINT.1.3v1",
+            "title": "External sharing SHALL be restricted to approved external domains and/or users in approved security groups per interagency collaboration needs."
+          },
+          "ztaCapabilityId": "1.8.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.8.2",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "21825",
+            "title": "Privileged users have short-lived sign-in sessions"
+          },
+          "ztaCapabilityId": "1.8.2"
+        }
+      ],
+      "scubaGear": [],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "1.9.1",
+      "msZeroTrust": [],
+      "scubaGear": [],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "A-CertEnrollChannelBinding",
+            "title": "Check if Extended Protection is in place for certificate requests"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertEnrollHttp",
+            "title": "Check if certificate enrollment can be done with HTTP"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertROCA",
+            "title": "Check for the ROCA vulnerability in certificates"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertTempAgent",
+            "title": "Check the permission of agent certificate templates"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertTempAnyPurpose",
+            "title": "Check for ESC2: Vulnerable EKU Configurations in Certificate Templates"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertTempAnyone",
+            "title": "Check if certificate templates can be edited by everyone."
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertTempCustomSubject",
+            "title": "Check for ESC1: Vulnerable Subject Control in Certificate Templates"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertTempNoSecurity",
+            "title": "Check if authentication certificate templates disallow the tracking of the certificate requester"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertWeakDSA",
+            "title": "Check for Certificates using the DSA algorithm for signature"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-CertWeakRsaComponent",
+            "title": "Check for Certificates using a weak RSA exponent"
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-DCLdapsProtocol",
+            "title": "Check if LDAPS is used with weak SSL protocol."
+          },
+          "ztaCapabilityId": "1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-MD2IntermediateCert",
+            "title": "Check for Intermediate Certificates using unsafe hashing algorithm (MD2)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-MD2RootCert",
+            "title": "Check for Root Certificates using unsafe hashing algorithm (MD2)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-MD4IntermediateCert",
+            "title": "Check for Intermediate Certificates using unsafe hashing algorithm (MD4)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-MD4RootCert",
+            "title": "Check for Root Certificates using unsafe hashing algorithm (MD4)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-MD5IntermediateCert",
+            "title": "Check for Intermediate Certificates using unsafe hashing algorithm (MD5)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-MD5RootCert",
+            "title": "Check for Root Certificates using unsafe hashing algorithm (MD5)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-SHA0IntermediateCert",
+            "title": "Check for Intermediate Certificates using unsafe hashing algorithm (SHA0)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-SHA0RootCert",
+            "title": "Check for Root Certificates using unsafe hashing algorithm (SHA0)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-SHA1IntermediateCert",
+            "title": "Check for Intermediate Certificates using unsafe hashing algorithm (SHA1)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-SHA1RootCert",
+            "title": "Check for Root Certificates using unsafe hashing algorithm (SHA1)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-WeakRSARootCert",
+            "title": "Check for certificates using a weak signing algorithm (RSA under 1024 bits)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-WeakRSARootCert2",
+            "title": "Check for Certificates using a relatively weak signing algorithm (RSA between 1024 bits and 2048 or expires after 2030)"
+          },
+          "ztaCapabilityId": "1.9.1",
+          "notes": "heuristic: PKI/certificate issue -> 1.9.1"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "2.1.1",
+      "msZeroTrust": [],
+      "scubaGear": [],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "S-DC-SubnetMissing",
+            "title": "Check for completeness of network declaration"
+          },
+          "ztaCapabilityId": "2.1.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-DefaultOUChanged",
+            "title": "Check if default OU location has been changed within the domain."
+          },
+          "ztaCapabilityId": "2.1.1",
+          "notes": "manual: Default OU changed affects provisioning -> identity management -> 2.1.1"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "2.2.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "24542",
+            "title": "Compliance policies protect macOS devices"
+          },
+          "ztaCapabilityId": "2.2.1"
+        },
+        {
+          "match": {
+            "testId": "24802",
+            "title": "Device cleanup rules maintain tenant hygiene by hiding inactive devices"
+          },
+          "ztaCapabilityId": "2.2.1"
+        },
+        {
+          "match": {
+            "testId": "24572",
+            "title": "Device enrollment notifications are enforced to ensure user awareness and secure onboarding"
+          },
+          "ztaCapabilityId": "2.2.1"
+        },
+        {
+          "match": {
+            "testId": "24794",
+            "title": "Terms and Conditions policies protect access to sensitive data"
+          },
+          "ztaCapabilityId": "2.2.1"
+        },
+        {
+          "match": {
+            "testId": "24823",
+            "title": "Company Portal branding and support settings enhance user experience and trust"
+          },
+          "ztaCapabilityId": "2.2.1"
+        },
+        {
+          "match": {
+            "testId": "35034",
+            "title": "Exact Data Match is configured for sensitive information detection"
+          },
+          "ztaCapabilityId": "2.2.1"
+        },
+        {
+          "match": {
+            "testId": "35022",
+            "title": "On-demand scans are configured for sensitive information discovery"
+          },
+          "ztaCapabilityId": "2.2.1"
+        },
+        {
+          "match": {
+            "testId": "35023",
+            "title": "OCR is enabled for sensitive information detection"
+          },
+          "ztaCapabilityId": "2.2.1"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.POWERPLATFORM.4.1v1",
+            "title": "Content Security Policy (CSP) SHALL be enforced for model-driven and canvas Power Apps."
+          },
+          "ztaCapabilityId": "2.2.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.2.2",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.TEAMS.7.1v1",
+            "title": "Attachments included with Teams messages SHOULD be scanned for malware."
+          },
+          "ztaCapabilityId": "2.2.2"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.3.3",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.16.1v1",
+            "title": "At a minimum, the following alerts SHALL be enabled: a. <b>Suspicious email sending patterns detected.</b> b. <b>Suspicious Connector Activity.</b> c. <b>Suspicious Email Forwarding Activity.</b> d. <b>Messages have been delayed.</b> e. <b>Tenant restricted from sending unprovisioned email.</b> f. <b>Tenant restricted from sending email.</b> g. <b>A potentially malicious URL click was detected.</b> <!--Policy: MS.EXO.16.1v1; Criticality: SHALL -->"
+          },
+          "ztaCapabilityId": "2.3.3"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.3.4",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "24573",
+            "title": "Security baselines are applied to Windows devices to strengthen security posture"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24574",
+            "title": "Attack Surface Reduction rules are applied to Windows devices to prevent exploitation of vulnerable system components"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24871",
+            "title": "Defender for Endpoint automatic enrollment is enforced to reduce risk from unmanaged Android threats"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24564",
+            "title": "Local account usage on Windows is restricted to reduce unauthorized access"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24561",
+            "title": "A macOS Cloud LAPS Policy is Created and Assigned"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24575",
+            "title": "Defender Antivirus policies protect Windows devices from malware"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24576",
+            "title": "Endpoint Analytics is enabled to help identify risks on Windows devices"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24690",
+            "title": "Update policies for macOS are enforced to reduce risk from unpatched vulnerabilities"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24784",
+            "title": "Defender Antivirus policies protect macOS devices from malware"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "24554",
+            "title": "Update policies for iOS/iPadOS are enforced to reduce risk from unpatched vulnerabilities"
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "25405",
+            "title": "Intelligent Local Access is enabled and configured"
+          },
+          "ztaCapabilityId": "2.3.4"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.2.3v1",
+            "title": "Sign-ins detected as high risk SHALL be blocked."
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.11.1v1",
+            "title": "Impersonation protection checks SHOULD be used."
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.11.3v1",
+            "title": "The phishing protection solution SHOULD include an AI-based phishing detection tool comparable to EOP Mailbox Intelligence."
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "MS.POWERPLATFORM.3.2v1",
+            "title": "An inbound/outbound connection allowlist SHOULD be configured."
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "MS.SHAREPOINT.3.1v1",
+            "title": "Expiration days for Anyone links SHALL be set to 30 days or less."
+          },
+          "ztaCapabilityId": "2.3.4"
+        },
+        {
+          "match": {
+            "testId": "MS.SHAREPOINT.3.3v1",
+            "title": "Reauthentication days for people who use a verification code SHALL be set to 30 days or less."
+          },
+          "ztaCapabilityId": "2.3.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.3.6",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.3.9v1",
+            "title": "Device code authentication SHOULD be blocked."
+          },
+          "ztaCapabilityId": "2.3.6"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.3.7",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.3.7v1",
+            "title": "Managed devices SHOULD be required for authentication."
+          },
+          "ztaCapabilityId": "2.3.7"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.3.8v1",
+            "title": "Managed Devices SHOULD be required to register MFA."
+          },
+          "ztaCapabilityId": "2.3.7"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.4.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "24870",
+            "title": "Secure Wi-Fi profiles protect macOS devices from unauthorized network access"
+          },
+          "ztaCapabilityId": "2.4.1"
+        },
+        {
+          "match": {
+            "testId": "24840",
+            "title": "Secure Wi-Fi profiles protect Android devices from unauthorized network access"
+          },
+          "ztaCapabilityId": "2.4.1"
+        },
+        {
+          "match": {
+            "testId": "24839",
+            "title": "Secure Wi-Fi profiles protect iOS devices from unauthorized network access"
+          },
+          "ztaCapabilityId": "2.4.1"
+        },
+        {
+          "match": {
+            "testId": "24552",
+            "title": "macOS Firewall policies protect against unauthorized network access"
+          },
+          "ztaCapabilityId": "2.4.1"
+        },
+        {
+          "match": {
+            "testId": "24540",
+            "title": "Windows Firewall policies protect against unauthorized network access"
+          },
+          "ztaCapabilityId": "2.4.1"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.DEFENDER.4.2v1",
+            "title": "The custom policy SHOULD be applied to Exchange, OneDrive, SharePoint, Teams chat, and Devices."
+          },
+          "ztaCapabilityId": "2.4.1"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.4.3v1",
+            "title": "The action for the custom policy SHOULD be set to block sharing sensitive information with everyone."
+          },
+          "ztaCapabilityId": "2.4.1"
+        },
+        {
+          "match": {
+            "testId": "MS.POWERPLATFORM.2.1v1",
+            "title": "A DLP policy SHALL be created to restrict connector access in the default Power Platform environment."
+          },
+          "ztaCapabilityId": "2.4.1"
+        },
+        {
+          "match": {
+            "testId": "MS.POWERPLATFORM.2.2v1",
+            "title": "Non-default environments SHOULD have at least one DLP policy affecting them."
+          },
+          "ztaCapabilityId": "2.4.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.4.2",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.SHAREPOINT.1.1v1",
+            "title": "External sharing for SharePoint SHALL be limited to Existing guests or Only people in your organization."
+          },
+          "ztaCapabilityId": "2.4.2"
+        },
+        {
+          "match": {
+            "testId": "MS.SHAREPOINT.1.2v1",
+            "title": "External sharing for OneDrive SHALL be limited to Existing guests or Only people in your organization."
+          },
+          "ztaCapabilityId": "2.4.2"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.4.3",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.5.1v1",
+            "title": "Only administrators SHALL be allowed to register applications."
+          },
+          "ztaCapabilityId": "2.4.3"
+        },
+        {
+          "match": {
+            "testId": "MS.AAD.5.2v1",
+            "title": "Only administrators SHALL be allowed to consent to applications."
+          },
+          "ztaCapabilityId": "2.4.3"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.5.1v1",
+            "title": "At a minimum, the alerts required by the CISA M365 Secure Configuration Baseline for Exchange Online SHALL be enabled."
+          },
+          "ztaCapabilityId": "2.4.3"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.14.3v1",
+            "title": "Allowed domains SHALL NOT be added to inbound anti-spam protection policies."
+          },
+          "ztaCapabilityId": "2.4.3"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.5.1v2",
+            "title": "Agencies SHOULD only allow installation of Microsoft apps approved by the agency."
+          },
+          "ztaCapabilityId": "2.4.3"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.5.2v2",
+            "title": "Agencies SHOULD only allow installation of third-party apps approved by the agency."
+          },
+          "ztaCapabilityId": "2.4.3"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.5.3v2",
+            "title": "Agencies SHOULD only allow installation of custom apps approved by the agency."
+          },
+          "ztaCapabilityId": "2.4.3"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.4.4",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.TEAMS.1.6v1",
+            "title": "Meeting recording SHOULD be disabled."
+          },
+          "ztaCapabilityId": "2.4.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "2.5.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.TEAMS.4.1v1",
+            "title": "Teams email integration SHALL be disabled."
+          },
+          "ztaCapabilityId": "2.5.1"
+        }
+      ],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "A-DC-Coerce",
+            "title": "RPC interfaces potentially vulnerable to Coerce attacks"
+          },
+          "ztaCapabilityId": "2.5.1",
+          "notes": "heuristic: Patch/OS/vulnerability -> 2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "A-WSUS-SslProtocol",
+            "title": "Check if WSUS is used with weak SSL protocol."
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-AesNotEnabled",
+            "title": "Check the use of Kerberos on services accounts without AES support"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-DC-2000",
+            "title": "Obsolete Domain Controller (Windows 2000)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-DC-2003",
+            "title": "Obsolete Domain Controller (Windows Server 2003)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-DC-2008",
+            "title": "Obsolete Domain Controller (Windows Server 2008)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-DC-2012",
+            "title": "Obsolete Domain Controller (Windows Server 2012)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-DC-NotUpdated",
+            "title": "Domain controller update"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-DefenderASR",
+            "title": "Verify that Defender ASR mitigations are in place"
+          },
+          "ztaCapabilityId": "2.5.1",
+          "notes": "manual: Defender ASR mitigations -> endpoint security -> 2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-DesEnabled",
+            "title": "Check the use of Kerberos with weak encryption (DES algorithm)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-FunctionalLevel1",
+            "title": "Ensure that the functional level of the domain and the forest are up to date to use the latest security features"
+          },
+          "ztaCapabilityId": "2.5.1",
+          "notes": "manual: Functional level outdated -> upgrade/system capability -> 2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-FunctionalLevel3",
+            "title": "Ensure that the functional level of the domain and the forest are up to date to use the latest security features"
+          },
+          "ztaCapabilityId": "2.5.1",
+          "notes": "manual: Functional level outdated -> upgrade/system capability -> 2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-FunctionalLevel4",
+            "title": "Ensure that the functional level of the domain and the forest are up to date to use the latest security features"
+          },
+          "ztaCapabilityId": "2.5.1",
+          "notes": "manual: Functional level outdated -> upgrade/system capability -> 2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-2000",
+            "title": "Obsolete OS (Windows 2000)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-2003",
+            "title": "Obsolete OS (Windows Server 2003)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-2008",
+            "title": "Obsolete OS (Windows Server 2008)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-2012",
+            "title": "Obsolete OS (Windows Server 2012)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-NT",
+            "title": "Obsolete OS (Windows NT)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-Vista",
+            "title": "Obsolete OS (Windows Vista)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-W10",
+            "title": "Obsolete OS (Windows 10 or Windows 11)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-Win7",
+            "title": "Obsolete OS (Windows 7)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-Win8",
+            "title": "Obsolete OS (Windows 8)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OS-XP",
+            "title": "Obsolete OS (Windows XP)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-OldNtlm",
+            "title": "Ensure that the NTLMv1 and old LM protocols are banned"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-SMB-v1",
+            "title": "DC vulnerability (SMB v1)"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-Vuln-MS14-068",
+            "title": "DC vulnerability (MS14-068) "
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-Vuln-MS17_010",
+            "title": "DC vulnerability (MS17-010) "
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-WSUS-HTTP",
+            "title": "Search for WSUS configuration using HTTP instead of HTTPS"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-WSUS-NoPinning",
+            "title": "Search for WSUS configuration where certificate pinning has been disabled"
+          },
+          "ztaCapabilityId": "2.5.1"
+        },
+        {
+          "match": {
+            "ruleId": "S-WSUS-UserProxy",
+            "title": "Search for WSUS configuration enabling the use of a user proxy"
+          },
+          "ztaCapabilityId": "2.5.1"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "2.6.2",
+      "msZeroTrust": [],
+      "scubaGear": [],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "A-BackupMetadata",
+            "title": "Check for the last backup date according to Microsoft standard"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "manual: Backup metadata/availability -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "A-DnsZoneAUCreateChild",
+            "title": "Check if Authenticated Users can create DNS records"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "semantic: Network segmentation/Boundary control -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "A-DnsZoneTransfert",
+            "title": "Check if DNS Zones are configured with Zone Transfers."
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "semantic: Network segmentation/Boundary control -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "A-DnsZoneUpdate1",
+            "title": "Critical DNS zones allow anonymous updates"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "semantic: Network segmentation/Boundary control -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "A-DnsZoneUpdate2",
+            "title": "Additional DNS zones allow anonymous updates"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "semantic: Network segmentation/Boundary control -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "A-NotEnoughDC",
+            "title": "Ensure that there are enough DCs to provide basic redundancy"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "manual: Insufficient DC redundancy -> availability/segmentation -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "S-DC-Inactive",
+            "title": "Check if all DC are active."
+          },
+          "ztaCapabilityId": "2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "S-DCRegistration",
+            "title": "Check if all DC are well registered."
+          },
+          "ztaCapabilityId": "2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "S-Domain$$$",
+            "title": "Check if a migration is in progress"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "manual: Domain migration in progress -> change management/segmentation -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "S-FirewallScript",
+            "title": "Verify if there are restrictions for internet connectivity of script engines"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "semantic: Network segmentation/Boundary control -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "S-KerberosArmoring",
+            "title": "Ensure that clients support Kerberos armoring when the domain functional level is at least Windows Server 2012"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "semantic: Network segmentation/Boundary control -> 2.6.2"
+        },
+        {
+          "match": {
+            "ruleId": "S-KerberosArmoringDC",
+            "title": "Ensure that DC supports Kerberos armoring when functional level is at least Windows Server 2012"
+          },
+          "ztaCapabilityId": "2.6.2",
+          "notes": "semantic: Network segmentation/Boundary control -> 2.6.2"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "3.1.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "21809",
+            "title": "Admin consent workflow is enabled"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21807",
+            "title": "Creating new applications and service principals is restricted to privileged users"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21810",
+            "title": "Resource-specific consent is restricted"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21885",
+            "title": "App registrations use safe redirect URIs"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21867",
+            "title": "Enterprise applications with high privilege Microsoft Graph API permissions have owners"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "23183",
+            "title": "Service principals use safe redirect URIs"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21992",
+            "title": "Application certificates must be rotated on a regular basis"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "24570",
+            "title": "Entra Connect Sync is configured with Service Principal Credentials"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21772",
+            "title": "Applications don't have client secrets configured"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21888",
+            "title": "App registrations must not have dangling or abandoned domain redirect URIs"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21770",
+            "title": "Inactive applications don’t have highly privileged Microsoft Graph API permissions"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21775",
+            "title": "Enforce standards for app secrets and certificates"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "24518",
+            "title": "Enterprise applications have owners"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21896",
+            "title": "Service principals don't have certificates or credentials associated with them"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "27017",
+            "title": "JavaScript Challenge is Enabled in Application Gateway WAF"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21776",
+            "title": "User consent settings are restricted"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "27016",
+            "title": "Rate Limiting is Enabled in Application Gateway WAF"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "21774",
+            "title": "Microsoft services applications don't have credentials configured"
+          },
+          "ztaCapabilityId": "3.1.1"
+        },
+        {
+          "match": {
+            "testId": "35018",
+            "title": "Users must provide justification to downgrade sensitivity labels"
+          },
+          "ztaCapabilityId": "3.1.1"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.POWERPLATFORM.5.1v1",
+            "title": "The ability to create Power Pages sites SHOULD be restricted to admins."
+          },
+          "ztaCapabilityId": "3.1.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "3.2.2",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.12.1v1",
+            "title": "IP allow lists SHOULD NOT be created."
+          },
+          "ztaCapabilityId": "3.2.2"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "3.3.2",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "21773",
+            "title": "Applications don't have certificates with expiration longer than 180 days"
+          },
+          "ztaCapabilityId": "3.3.2"
+        }
+      ],
+      "scubaGear": [],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "3.4.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "25480",
+            "title": "Quick Access has assigned users or groups"
+          },
+          "ztaCapabilityId": "3.4.1"
+        }
+      ],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.3.4v1",
+            "title": "The Authentication Methods Manage Migration feature SHALL be set to Migration Complete."
+          },
+          "ztaCapabilityId": "3.4.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.1.1v2",
+            "title": "Automatic forwarding to external domains SHALL be disabled."
+          },
+          "ztaCapabilityId": "3.4.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "3.4.4",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.8.3v1",
+            "title": "Guest invites SHOULD only be allowed to specific external domains that have been authorized by the agency for legitimate business purposes."
+          },
+          "ztaCapabilityId": "3.4.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.3.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "35038",
+            "title": "Insider Risk Management Policies Enabled for Risky AI Usage"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35037",
+            "title": "Purview audit logging enabled"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35020",
+            "title": "Auto-labeling enforcement mode enabled"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35021",
+            "title": "Auto-Labeling Policies Enabled for SharePoint and OneDrive"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35027",
+            "title": "OME Custom Branding Templates"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35011",
+            "title": "Super User Membership Configuration"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35012",
+            "title": "Container labels are configured for Teams, Groups, and Sites"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35014",
+            "title": "Email label inheritance from attachments configured"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35019",
+            "title": "Auto-labeling policies are configured for all Microsoft 365 workloads"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35005",
+            "title": "Sensitivity labels are enabled for SharePoint and OneDrive"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35016",
+            "title": "Mandatory labeling is enabled in sensitivity label policies"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35013",
+            "title": "Sensitivity labels with encryption are configured"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35009",
+            "title": "Co-authoring is enabled for files encrypted with sensitivity labels"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35010",
+            "title": "Double Key Encryption labels are configured"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "35006",
+            "title": "PDF labeling is enabled in SharePoint"
+          },
+          "ztaCapabilityId": "4.3.1"
+        },
+        {
+          "match": {
+            "testId": "26886",
+            "title": "Diagnostic logging is enabled for DDoS-protected public IPs"
+          },
+          "ztaCapabilityId": "4.3.1"
+        }
+      ],
+      "scubaGear": [],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.3.4",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.10.3v1",
+            "title": "Email scanning SHALL be capable of reviewing emails after delivery."
+          },
+          "ztaCapabilityId": "4.3.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.4.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.8.3v1",
+            "title": "The selected DLP solution SHOULD offer services comparable to the native DLP solution offered by Microsoft."
+          },
+          "ztaCapabilityId": "4.4.1"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.6.1v1",
+            "title": "A DLP solution SHALL be enabled. The selected DLP solution SHOULD offer services comparable to the native DLP solution offered by Microsoft."
+          },
+          "ztaCapabilityId": "4.4.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.4.5",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.4.1v1",
+            "title": "Security logs SHALL be sent to the agency's security operations center for monitoring."
+          },
+          "ztaCapabilityId": "4.4.5"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.9.1v2",
+            "title": "Emails SHALL be filtered by attachment file types."
+          },
+          "ztaCapabilityId": "4.4.5"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.9.2v1",
+            "title": "The attachment filter SHOULD attempt to determine the true file type and assess the file extension."
+          },
+          "ztaCapabilityId": "4.4.5"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.9.3v2",
+            "title": "Disallowed file types SHALL be determined and enforced."
+          },
+          "ztaCapabilityId": "4.4.5"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.15.2v1",
+            "title": "Direct download links SHOULD be scanned for malware."
+          },
+          "ztaCapabilityId": "4.4.5"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.5.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "24569",
+            "title": "FileVault encryption protects data on macOS devices"
+          },
+          "ztaCapabilityId": "4.5.1"
+        },
+        {
+          "match": {
+            "testId": "24550",
+            "title": "Data on Windows is protected by BitLocker encryption"
+          },
+          "ztaCapabilityId": "4.5.1"
+        }
+      ],
+      "scubaGear": [],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.6.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.8.4v1",
+            "title": "At a minimum, the DLP solution SHALL restrict sharing credit card numbers, U.S. Individual Taxpayer Identification Numbers (ITIN), and U.S. Social Security numbers (SSN) via email."
+          },
+          "ztaCapabilityId": "4.6.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.6.2",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.DEFENDER.6.3v1",
+            "title": "Audit logs SHALL be maintained for at least the minimum duration dictated by OMB M-21-31."
+          },
+          "ztaCapabilityId": "4.6.2"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.17.3v1",
+            "title": "Audit logs SHALL be maintained for at least the minimum duration dictated by OMB M-21-31 (Appendix C)."
+          },
+          "ztaCapabilityId": "4.6.2"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.6.4",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.8.1v2",
+            "title": "A DLP solution SHALL be used."
+          },
+          "ztaCapabilityId": "4.6.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "4.7.4",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.DEFENDER.1.2v1",
+            "title": "All users SHALL be added to Exchange Online Protection (EOP) in either the standard or strict preset security policy."
+          },
+          "ztaCapabilityId": "4.7.4"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.1.3v1",
+            "title": "All users SHALL be added to Defender for Office 365 protection in either the standard or strict preset security policy."
+          },
+          "ztaCapabilityId": "4.7.4"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.1.4v1",
+            "title": "Sensitive accounts SHALL be added to Exchange Online Protection in the strict preset security policy."
+          },
+          "ztaCapabilityId": "4.7.4"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.1.5v1",
+            "title": "Sensitive accounts SHALL be added to Defender for Office 365 protection in the strict preset security policy."
+          },
+          "ztaCapabilityId": "4.7.4"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.4.1v2",
+            "title": "A custom policy SHALL be configured to protect PII and sensitive information, as defined by the agency, blocking at a minimum: credit card numbers, U.S. Individual Taxpayer Identification Numbers (ITIN), and U.S. Social Security numbers (SSN)."
+          },
+          "ztaCapabilityId": "4.7.4"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.4.5v1",
+            "title": "A list of apps that are restricted from accessing files protected by DLP policy SHOULD be defined."
+          },
+          "ztaCapabilityId": "4.7.4"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.8.2v2",
+            "title": "The DLP solution SHALL protect personally identifiable information (PII) and sensitive information, as defined by the agency."
+          },
+          "ztaCapabilityId": "4.7.4"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.2.1v2",
+            "title": "External access for users SHALL only be enabled on a per-domain basis."
+          },
+          "ztaCapabilityId": "4.7.4"
+        },
+        {
+          "match": {
+            "testId": "MS.TEAMS.6.2v1",
+            "title": "The DLP solution SHALL protect personally identifiable information (PII) and sensitive information, as defined by the agency. At a minimum, sharing of credit card numbers, taxpayer identification numbers (TINs), and Social Security numbers (SSNs) via email SHALL be restricted."
+          },
+          "ztaCapabilityId": "4.7.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "5.1.1",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "25406",
+            "title": "Internet access forwarding profile is enabled"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25381",
+            "title": "Network traffic is routed through Global Secure Access for security policy enforcement"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25420",
+            "title": "Network access logs are retained for security analysis and compliance requirements"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25372",
+            "title": "Global Secure Access (GSA) client is deployed on all managed endpoints"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25376",
+            "title": "Microsoft 365 traffic is actively flowing through Global Secure Access"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25550",
+            "title": "Inspection of Outbound TLS Traffic is Enabled on Azure Firewall"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25411",
+            "title": "TLS inspection is enabled and correctly configured for outbound traffic in Global Secure Access"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25408",
+            "title": "Global Secure Access web content filtering is enabled and configured"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25399",
+            "title": "Private DNS is configured for internal name resolution"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25419",
+            "title": "Network access activity is visible to security operations for threat detection and response"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25391",
+            "title": "Private network connectors are active and healthy to maintain Zero Trust access to internal resources"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25409",
+            "title": "Global Secure Access Web content filtering controls internet access based on website categories"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25535",
+            "title": "Outbound traffic from VNET integrated workloads is routed through Azure Firewall"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "25537",
+            "title": "Threat intelligence is Enabled in Deny Mode on Azure Firewall"
+          },
+          "ztaCapabilityId": "5.1.1"
+        },
+        {
+          "match": {
+            "testId": "21845",
+            "title": "Temporary access pass is enabled"
+          },
+          "ztaCapabilityId": "5.1.1"
+        }
+      ],
+      "scubaGear": [],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "5.2.5",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.DEFENDER.1.1v1",
+            "title": "The standard and strict preset security policies SHALL be enabled."
+          },
+          "ztaCapabilityId": "5.2.5"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "5.4.2",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.7.1v1",
+            "title": "A minimum of two users and a maximum of eight users SHALL be provisioned with the Global Administrator role."
+          },
+          "ztaCapabilityId": "5.4.2"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "5.4.4",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.DEFENDER.2.1v1",
+            "title": "User impersonation protection SHOULD be enabled for sensitive accounts in both the standard and strict preset policies."
+          },
+          "ztaCapabilityId": "5.4.4"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.2.2v1",
+            "title": "Domain impersonation protection SHOULD be enabled for domains owned by the agency in both the standard and strict preset policies."
+          },
+          "ztaCapabilityId": "5.4.4"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.2.3v1",
+            "title": "Domain impersonation protection SHOULD be added for important partners in both the standard and strict preset policies."
+          },
+          "ztaCapabilityId": "5.4.4"
+        },
+        {
+          "match": {
+            "testId": "MS.DEFENDER.4.4v1",
+            "title": "Notifications to inform users and help educate them on the proper use of sensitive information SHOULD be enabled in the custom policy."
+          },
+          "ztaCapabilityId": "5.4.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "6.1.4",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.EXO.9.5v1",
+            "title": "At a minimum, click-to-run files SHOULD be blocked (e.g., .exe, .cmd, and .vbe)."
+          },
+          "ztaCapabilityId": "6.1.4"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "7.1.2",
+      "msZeroTrust": [],
+      "scubaGear": [],
+      "pingCastle": [
+        {
+          "match": {
+            "ruleId": "A-AuditDC",
+            "title": "Check if there is the expected audit policy on domain controllers."
+          },
+          "ztaCapabilityId": "7.1.2"
+        },
+        {
+          "match": {
+            "ruleId": "A-AuditPowershell",
+            "title": "Check if PowerShell logging is enabled."
+          },
+          "ztaCapabilityId": "7.1.2"
+        },
+        {
+          "match": {
+            "ruleId": "A-SMB2SignatureNotEnabled",
+            "title": "Check if the file share protocol can sign its network dialog"
+          },
+          "ztaCapabilityId": "7.1.2",
+          "notes": "semantic: Logging/audit -> 7.1.2"
+        },
+        {
+          "match": {
+            "ruleId": "A-SMB2SignatureNotRequired",
+            "title": "Check if the file share protocol requires its client to sign its network dialog"
+          },
+          "ztaCapabilityId": "7.1.2",
+          "notes": "semantic: Logging/audit -> 7.1.2"
+        }
+      ]
+    },
+    {
+      "ztaCapabilityId": "7.2.1",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.DEFENDER.5.2v1",
+            "title": "The alerts SHOULD be sent to a monitored address or incorporated into a Security Information and Event Management (SIEM)."
+          },
+          "ztaCapabilityId": "7.2.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.10.1v1",
+            "title": "Emails SHALL be scanned for malware."
+          },
+          "ztaCapabilityId": "7.2.1"
+        },
+        {
+          "match": {
+            "testId": "MS.EXO.16.2v1",
+            "title": "The alerts SHOULD be sent to a monitored address or incorporated into a security information and event management (SIEM) system."
+          },
+          "ztaCapabilityId": "7.2.1"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "7.2.3",
+      "msZeroTrust": [],
+      "scubaGear": [
+        {
+          "match": {
+            "testId": "MS.AAD.7.8v1",
+            "title": "User activation of the Global Administrator role SHALL trigger an alert."
+          },
+          "ztaCapabilityId": "7.2.3"
+        }
+      ],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "7.2.4",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "22124",
+            "title": "High priority Microsoft Entra recommendations are addressed"
+          },
+          "ztaCapabilityId": "7.2.4"
+        },
+        {
+          "match": {
+            "testId": "21860",
+            "title": "Diagnostic settings are configured for all Microsoft Entra logs"
+          },
+          "ztaCapabilityId": "7.2.4"
+        },
+        {
+          "match": {
+            "testId": "21866",
+            "title": "All Microsoft Entra recommendations are addressed"
+          },
+          "ztaCapabilityId": "7.2.4"
+        },
+        {
+          "match": {
+            "testId": "35039",
+            "title": "Communication compliance monitoring is configured for Microsoft Copilot"
+          },
+          "ztaCapabilityId": "7.2.4"
+        }
+      ],
+      "scubaGear": [],
+      "pingCastle": []
+    },
+    {
+      "ztaCapabilityId": "7.6.2",
+      "msZeroTrust": [
+        {
+          "match": {
+            "testId": "25415",
+            "title": "Enterprise generative AI applications are protected from prompt injection attacks through AI Gateway"
+          },
+          "ztaCapabilityId": "7.6.2"
+        },
+        {
+          "match": {
+            "testId": "35040",
+            "title": "Communication compliance monitoring is configured for enterprise AI tools"
+          },
+          "ztaCapabilityId": "7.6.2"
+        }
+      ],
+      "scubaGear": [],
+      "pingCastle": []
+    }
+  ]
+}
